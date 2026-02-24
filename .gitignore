@@ -1,0 +1,12 @@
+# Execluded folders
+/vendor
+
+# Execluded Files
+# challenges.md
+
+# Execluded extensions
+*.txt
+*.env
+
+# We have downloaded a library called dump
+composer require --dev symfony/var-dumper
